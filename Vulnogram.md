@@ -1,4 +1,3 @@
-## Vulnogram
 Making the world safer one CVE ID at a time, since 2017.
 
 ## Introduction
